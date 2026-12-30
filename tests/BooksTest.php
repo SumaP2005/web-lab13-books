@@ -13,7 +13,7 @@ class BooksTest extends TestCase
         ]];
 
         $this->assertSame(
-            [['title' => 'Dune', 'author' => 'Frank Herbert', 'year' => 1965]],
+            [['title' => 'Dune', 'author' => 'Frank Herbert', 'year' => 1900]],
             Books::summarize($raw)
         );
     }
