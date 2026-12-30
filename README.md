@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/SumaP2005/web-lab13-books/actions/workflows/ci.yml/badge.svg)
 
-**Live:** https://YOUR-APP.onrender.com
+**Live:** https://web-lab13-books-production.up.railway.app
 
 Searches books by title or author, using the [Open Library](https://openlibrary.org/) API through our own PHP backend.
 
